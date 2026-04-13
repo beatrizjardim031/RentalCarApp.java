@@ -14,9 +14,21 @@ public class RentalCar {
         return input.nextInt();
     }
     public static String tollTag(Scanner input) {
-        System.out.printf("Do you want to add an electronic toll tag? (yes/no)%n");
+        System.out.printf("Do you want to add an electronic toll tag at $3.95/day? (yes/no)%n");
         return input.nextLine();
-
     }
+    public static String gps(Scanner input) {
+        System.out.printf("Do you want a GPS at $2.95/day (yes/no)%n");
+        return input.nextLine();
+    }
+    public static String roadAssistance(Scanner input) {
+        System.out.printf("Do you want roadside assistance at $3.95/day (yes/no)%n");
+        return input.nextLine();
+    }
+    public static int age(Scanner input) {
+        System.out.printf("How old are you?%n");
+        return input.nextInt();
+    }
+
 }
 
