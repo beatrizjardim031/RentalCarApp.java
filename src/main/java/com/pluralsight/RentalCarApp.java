@@ -43,7 +43,7 @@ public class RentalCarApp {
         double surcharge = 0;
         double basicRental = 29.99;
         double rentalTotal = basicRental * numberDays;
-
+        double basicRentalTotal;
 
         input.nextLine();
 
@@ -64,7 +64,7 @@ public class RentalCarApp {
         System.out.printf("%nBasic rental: $%.2f\nUnderage Surcharge: $%.2f\n\nTotal: $%.2f", basicRental, surcharge, rentalTotal);
 
 
-
+        input.close();
     }
 
 }
