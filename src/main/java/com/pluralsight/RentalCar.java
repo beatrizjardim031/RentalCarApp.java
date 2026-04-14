@@ -30,5 +30,13 @@ public class RentalCar {
         return input.nextInt();
     }
 
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        double basicRental = 29.00;
+
+
+    }
+
 }
 
