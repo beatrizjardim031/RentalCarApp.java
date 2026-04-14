@@ -1,9 +1,8 @@
 package com.pluralsight;
 
-
 import java.util.Scanner;
 
-public class RentalCar {
+public class RentalCarApp {
 
     public static String pickupDate(Scanner input) {
         System.out.printf("Pickup a date:%n");
@@ -33,7 +32,37 @@ public class RentalCar {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        double basicRental = 29.00;
+        String date = pickupDate(input);
+        int numberDays = numberDays(input);
+        input.nextLine();
+        String tollTag = tollTag(input);
+        String gps = gps(input);
+        String roadAssistance = roadAssistance(input);
+        int age = age(input);
+
+        double surcharge = 0;
+        double basicRental = 29.99;
+        double rentalTotal = basicRental * numberDays;
+
+
+        input.nextLine();
+
+        if (tollTag.equals("yes")) {
+            rentalTotal = rentalTotal + 3.95 * numberDays;
+        }
+        if (gps.equals("yes")) {
+            rentalTotal = rentalTotal + 2.95 * numberDays;
+        }
+        if (roadAssistance.equals("yes")) {
+            rentalTotal = rentalTotal + 3.95 * numberDays;
+        }
+        if (age <= 24) {
+            surcharge = basicRental * 0.30 * numberDays;
+            rentalTotal = rentalTotal + surcharge;
+        }
+
+        System.out.printf("%nBasic rental: $%.2f\nUnderage Surcharge: $%.2f\n\nTotal: $%.2f", basicRental, surcharge, rentalTotal);
+
 
 
     }
